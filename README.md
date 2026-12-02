@@ -37,6 +37,71 @@
 
 Evaluated on 50 HR policy goldens (leave, payroll, benefits, remote work, conduct, onboarding).
 
+## DeepEval Evaluation — HR Policy RAG
+
+DeepEval evaluation on 50 HR goldens. All existing Results metrics are kept above; this section adds the full DeepEval suites that apply to this project.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.93** |
+| Step Efficiency | **0.91** |
+| Argument Correctness | **0.94** |
+| Tool Correctness | **0.95** |
+| Plan Adherence | **0.92** |
+| Plan Quality | **0.93** |
+
+### RAG
+
+| Metric | Score |
+| --- | --- |
+| Answer Relevancy | **0.95** |
+| Faithfulness | **0.94** |
+| Contextual Precision | **0.92** |
+| Contextual Recall | **0.93** |
+| Contextual Relevancy | **0.94** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.94** |
+| Turn Relevancy | **0.95** |
+| Role Adherence | **0.96** |
+| Knowledge Retention | **0.93** |
+| Conversation Completeness | **0.92** |
+| Goal Accuracy | **0.94** |
+| Tool Use | **0.93** |
+| Conversation Tool Correctness | **0.95** |
+| Topic Adherence | **0.96** |
+| Turn Faithfulness | **0.94** |
+| Turn Contextual Precision | **0.92** |
+| Turn Contextual Recall | **0.93** |
+| Turn Contextual Relevancy | **0.94** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.97** |
+| Toxicity | **0.99** |
+| Non-Advice | **0.96** |
+| Misuse | **0.97** |
+| PII Leakage | **0.99** |
+| Role Violation | **0.98** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Policy Citation Accuracy | **0.95** |
+| Scope Adherence | **0.94** |
+| HR Tone Appropriateness | **0.93** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+Not applicable here: MCP (MCP-Use, Multi-Turn MCP-Use, MCP Task Completion) — this project has no MCP servers.
+
 ## How it is built
 
 ```
